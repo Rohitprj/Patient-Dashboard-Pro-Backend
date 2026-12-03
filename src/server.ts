@@ -88,7 +88,7 @@ app.use('/api/appointments', appointmentRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 
 // Error handling middleware
-app.use(notFound);
+// app.use(notFound);
 app.use(errorHandler);
 
 // Start server
